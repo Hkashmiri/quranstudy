@@ -1,4 +1,4 @@
-# Welcome to your InstantDB NextJS app 👋
+# Welcome Quran Study the Quran memorization app
 
 [InstantDB Docs](https://www.instantdb.com/docs)
 [NextJS Docs](https://nextjs.org/docs)
